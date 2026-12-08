@@ -1,6 +1,6 @@
 {
   "name": "@opentelemetry/auto-instrumentations-node",
-  "version": "0.84.1",
+  "version": "0.84.2",
   "description": "Metapackage which bundles opentelemetry node core and contrib instrumentations",
   "author": "OpenTelemetry Authors",
   "homepage": "https://github.com/open-telemetry/opentelemetry-js-contrib/tree/main/packages/auto-instrumentations-node#readme",
@@ -91,8 +91,8 @@
     "@opentelemetry/instrumentation-mysql2": "^0.72.1",
     "@opentelemetry/instrumentation-nestjs-core": "^0.73.1",
     "@opentelemetry/instrumentation-net": "^0.70.1",
-    "@opentelemetry/instrumentation-openai": "^0.24.1",
-    "@opentelemetry/instrumentation-oracledb": "^0.51.1",
+    "@opentelemetry/instrumentation-openai": "^0.25.0",
+    "@opentelemetry/instrumentation-oracledb": "^0.51.2",
     "@opentelemetry/instrumentation-pg": "^0.79.1",
     "@opentelemetry/instrumentation-pino": "^0.72.1",
     "@opentelemetry/instrumentation-redis": "^0.74.1",
@@ -107,7 +107,7 @@
     "@opentelemetry/resource-detector-aws": "^3.2.1",
     "@opentelemetry/resource-detector-azure": "^0.34.1",
     "@opentelemetry/resource-detector-container": "^0.9.3",
-    "@opentelemetry/resource-detector-gcp": "^0.61.1",
+    "@opentelemetry/resource-detector-gcp": "^0.61.2",
     "@opentelemetry/resources": "^3.0.0",
     "@opentelemetry/sdk-node": "^0.302.0"
   },
